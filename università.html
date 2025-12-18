@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guida alla Scelta della Facoltà Universitaria</title>
+    <style>
+        /* CSS di base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f9fb;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        header h1 {
+            font-size: 3em;
+            letter-spacing: 2px;
+        }
+        .content {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        h2 {
+            color: #2575fc;
+            margin-bottom: 15px;
+            font-size: 2em;
+            text-transform: uppercase;
+        }
+        p {
+            margin-bottom: 20px;
+        }
+        .tips, .faq {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .tip, .faq-item {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .tip:hover, .faq-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        .tip h3, .faq-item h3 {
+            color: #2575fc;
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+        .tip p, .faq-item p {
+            font-size: 1em;
+            color: #555;
+        }
+        .icon {
+            font-size: 1.8em;
+            color: #2575fc;
+            margin-right: 10px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            position: relative;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5em;
+            }
+            h2 {
+                font-size: 1.6em;
+            }
+        }
+
+        /* Aggiungi animazioni per il titolo */
+        @keyframes slideIn {
+            0% { opacity: 0; transform: translateY(-20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        header h1 {
+            animation: slideIn 1s ease-out;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Guida alla Scelta della Facoltà Universitaria</h1>
+    </header>
+
+    <div class="content">
+        <section>
+            <h2>Perché è Fondamentale una Buona Scelta?</h2>
+            <p>La scelta della facoltà universitaria non è solo un passo importante per il tuo futuro professionale, ma anche per la tua realizzazione personale. Conoscere le proprie inclinazioni, passioni e obiettivi a lungo termine ti aiuterà a fare la scelta giusta e ad affrontare con successo questo percorso.</p>
+            <p>Sei pronto a fare il primo passo verso un futuro soddisfacente? Ecco alcuni consigli pratici che ti aiuteranno a scegliere al meglio!</p>
+        </section>
+
+        <section>
+            <h2>5 Consigli Utili per Scegliere la Facoltà Giusta</h2>
+            <div class="tips">
+                <div class="tip">
+                    <h3><i class="icon">🎨</i>Scopri le tue passioni</h3>
+                    <p>Chiediti cosa ami fare nel tempo libero. Se ti appassiona l'arte, il design o la letteratura, una facoltà umanistica potrebbe essere ideale per te. Se sei curioso della tecnologia, forse informatica o ingegneria sono ciò che fa per te.</p>
+                </div>
+                <div class="tip">
+                    <h3><i class="icon">🧠</i>Valuta le tue abilità</h3>
+                    <p>Hai un'inclinazione per i numeri, o un talento artistico? Le tue competenze e inclinazioni naturali possono guidarti verso il percorso giusto. Se eccelli nelle materie scientifiche, scienze, medicina o ingegneria potrebbero essere opzioni da considerare.</p>
+                </div>
+                <div class="tip">
+                    <h3><i class="icon">💼</i>Esplora le opportunità di lavoro</h3>
+                    <p>Ogni facoltà offre diverse prospettive professionali. Alcuni corsi portano direttamente a professioni con una forte domanda nel mercato del lavoro. Scopri le possibilità di carriera per ogni facoltà prima di decidere.</p>
+                </div>
+                <div class="tip">
+                    <h3><i class="icon">🤝</i>Parla con chi ha già scelto</h3>
+                    <p>Un confronto diretto con studenti che stanno già seguendo un determinato corso di laurea può darti una visione realistica e sincera del percorso. Partecipa a giornate di orientamento o chiedi esperienze dirette online.</p>
+                </div>
+                <div class="tip">
+                    <h3><i class="icon">🔄</i>Accetta che potresti cambiare idea</h3>
+                    <p>Non c'è nulla di male a cambiare facoltà. Molti studenti cambiano percorso durante il primo anno o addirittura dopo, a volte scoprono passioni o attitudini che non avevano considerato inizialmente.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Domande Frequenti</h2>
+            <div class="faq">
+                <div class="faq-item">
+                    <h3>È troppo tardi per cambiare facoltà?</h3>
+                    <p>No, cambiare facoltà è una scelta comune. Se ti accorgi che il percorso scelto non è quello giusto per te, non è mai troppo tardi per fare un cambiamento positivo. Il primo passo è fare un’analisi di ciò che ti piace davvero.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Come so se una facoltà è giusta per me?</h3>
+                    <p>Fai delle ricerche sui programmi di studio, partecipa agli open day universitari e cerca testimonianze online. Se l'idea di studiare determinate materie ti entusiasma, probabilmente è un buon segno!</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Come trovare informazioni sulle prospettive lavorative?</h3>
+                    <p>Consulta portali di orientamento, leggi statistiche sul mercato del lavoro, e parla con esperti di settore. Scopri le opportunità di stage e lavoro che una facoltà può offrire, specialmente quelle con alta domanda nel mercato del lavoro.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Guida alla Scelta Universitaria - Tutti i diritti riservati</p>
+    </footer>
+
+</body>
+</html>
